@@ -1,0 +1,10 @@
+# Ignorar a folha de cálculo com propostas e dados financeiros
+smartPorposal_2026_2027.xlsx
+*.xlsx
+*.xls
+
+# Ignorar cópias antigas ou ficheiros temporários de desenvolvimento
+*__old.html
+*~
+.DS_Store
+Thumbs.db
